@@ -17,7 +17,7 @@
       if (!this.ctx && typeof AudioContext !== 'undefined') {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
         this.ctx = new AudioCtx();
-      }
+      } 
       if (this.ctx && this.ctx.state === 'suspended') {
         this.ctx.resume();
       }
