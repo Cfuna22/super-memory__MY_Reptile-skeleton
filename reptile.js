@@ -22,7 +22,7 @@
         this.ctx.resume();
       }
     }
- 
+
     playStep(isHeavy = false) {
       if (!this.enabled || !this.ctx) return;
       try {
